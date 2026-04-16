@@ -1,0 +1,16 @@
+{
+  "name": "Turner Quality Tax & Accounting",
+  "short_name": "TQ Tax",
+  "description": "Expert tax preparation and accounting services - 33 years serving Detroit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#8CB800",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
